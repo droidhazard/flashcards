@@ -112,7 +112,7 @@ for item in list_to_use:
     answer = item[1]
 
     user_answer = input(f"{question}: ")
-    progress = f"{list_to_use.index(item)}/{len(list_to_use)}"
+    progress = f"{list_to_use.index(item)+1}/{len(list_to_use)}"
     if user_answer == answer:
         print("✅,", progress)
     else:
