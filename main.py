@@ -9,7 +9,7 @@ abbreviations = [
     ["atm", "automated teller machine"],
     ["ecg", "electrocardiogram"],
     ["saarc", "south asian association of regional cooperation"],
-    ["uno", "united nations organizations"],
+    ["uno", "united nations organization"],
     ["aids", "acquired immunodeficiency syndrome"],
     ["pin", "personal identification module"],
     ["lan", "local area network"],
@@ -102,8 +102,10 @@ word_mean_50 = [
         "cosmopolitan",
     ],
 ]
+difficult_words = []
 
-list_to_use = word_mean_50
+list_to_use = abbreviations
+
 
 random.shuffle(list_to_use)
 
@@ -117,6 +119,10 @@ for item in list_to_use:
         print("✅,", progress)
     else:
         print("❌", answer, progress)
+        difficult_words.append(item[1])
+
+print("Difficult words ❌: ")
+print(difficult_words)
 
 
 # while True:
