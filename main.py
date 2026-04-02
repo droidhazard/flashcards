@@ -158,12 +158,18 @@ islamiat_50 = [
 
 difficult_words = []
 
-list_to_use = islamiat_50
+# * OPTIONS
+list_to_use = islamiat_50  # <List name>
+shuffle = False  # True/False
+cursor = 14  # 0 for beginning of the list
 
 
-random.shuffle(list_to_use)
+if shuffle == True:
+    random.shuffle(list_to_use)
 
 for item in list_to_use:
+    if list_to_use.index(item) < cursor:
+        continue
     question = item[0]
     answer = item[1]
 
