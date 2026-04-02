@@ -3,7 +3,7 @@ import math
 
 # ["", ""]
 
-abbreviations = [
+abbreviations_1 = [
     ["nadra", "national database and registration authority"],
     ["dna", "deoxyribonucleic acid"],
     ["atm", "automated teller machine"],
@@ -28,7 +28,7 @@ abbreviations = [
     ["suparco", "pakistan space and upper atmosphere research commission"],
     ["nato", "north atlantic treaty organization"],
     ["nasa", "national aeronautics and space administration"],
-    ["icc", "internation cricket council"],
+    ["icc", "international cricket council"],
     ["plo", "palestine liberation organization"],
     ["radar", "radio detection and ranging"],
     ["sonar", "sound navigation and ranging"],
@@ -65,6 +65,7 @@ word_mean_50 = [
     ["the scientific study of heavenly bodies", "astronomy"],
     ["a person who does not belive in god", "atheist"],
     ["government by one person", "autocracy"],
+    ["government by the nobles", "aristocracy"],
     ["a place in which public records are kept", "archives"],
     ["a place where weapons are stored or manufactured", "aresnal"],
     ["a place where birds are kept", "aviary"],
@@ -102,9 +103,62 @@ word_mean_50 = [
         "cosmopolitan",
     ],
 ]
+
+islamiat_50 = [
+    ["The word quran means", "one that is read"],
+    ["___ total number of surah", "114"],
+    ["___ total makki surah", "86"],
+    ["___ total rukus", "558"],
+    ["longest surah", "al baqarah"],
+    ["shortest surah", "al kausar"],
+    ["is the last surah", "an naas"],
+    ["___ sujood in quran", "14"],
+    ["___ verses were revealed in the firsy wahy", "5"],
+    ["Namaz commended in quran for ___ times", "700"],
+    ["2nd revealed surah of quran is surah", "al mudassir"],
+    ["3rd revealed surah of quran is surah ", "al muzammil"],
+    ["which surah contains 2 bismillah", "surah an naml"],
+    ["how many surahs starts with curse", "3"],
+    ["who was the the first hafiz of quran", "hazrat usman"],
+    ["how many ghazwas described in quran", "12"],
+    ["which ghaar is mentioned in surah at-tauba?", "sor"],
+    ["which surah is known as surah widah", "an nasr"],
+    ["who applied diacritical points in quran?", "hajjaj bin yousuf"],
+    ["quran complete reveletion in ___ years?", "23"],
+    ["how many surah start with the name of prophets?", "6"],
+    ["which surah revealed wholly for woman?", "surah maryam"],
+    ["which was the first revealed book?", "taurat"],
+    ["how many stages in quran?", "7"],
+    ["first muslim interpreter of quran in english is", "khalifa abdul hakeem"],
+    ["who translated holy quran in punjabi?", "hafiz lakhvi"],
+    ["second longest surah is", "al imran"],
+    ["fatiha means", "opening"],
+    ["first surah revealed in madina was surah", "al fatiha"],
+    ["first complete madni surah is", "al baqarah"],
+    ["how many angels mentioned in quran?", "7"],
+    ["surah anaam means?", "camel"],
+    ["surah ankabut means?", "spider"],
+    ["the major part of quran is revealed in which time of day?", "night"],
+    ["generally ayah of sajdah occur in ___ surahs?", "makki"],
+    ["Torait means", "light"],
+    ["Ikhlas means?", "purity"],
+    ["surah ar rahman is in ___th para", "27"],
+    ["al-alaq means?", "clot of blood"],
+    ["bride of quran is surah ___?", "rahman"],
+    ["___ is the greatest miracle of propher muhammad?", "quran"],
+    ["first sindhi translation of quran by", "aakhund azizullah halai"],
+    ["Injeel means", "good news"],
+    ["abulation made obligatory in ___th A.H", "5"],
+    ["procedure of abulation is present in surah al", "maidah"],
+    ["interest was prohibited in ___th A.H", "8"],
+    ["Kashf means", "vision"],
+    ["Number of angels of hell is", "19"],
+    ["Gate keeper of hell is", "malik"],
+]
+
 difficult_words = []
 
-list_to_use = abbreviations
+list_to_use = islamiat_50
 
 
 random.shuffle(list_to_use)
@@ -119,7 +173,7 @@ for item in list_to_use:
         print("✅,", progress)
     else:
         print("❌", answer, progress)
-        difficult_words.append(item[1])
+        difficult_words.append(item[0])
 
 print("Difficult words ❌: ")
 print(difficult_words)
