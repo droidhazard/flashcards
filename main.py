@@ -144,7 +144,7 @@ islamiat_50 = [
     ["Ikhlas means?", "purity"],
     ["surah ar rahman is in ___th para", "27"],
     ["al-alaq means?", "clot of blood"],
-    ["bride of quran is surah ___?", "rahman"],
+    ["bride of quran is surah ___?", "ar rahman"],
     ["___ is the greatest miracle of propher muhammad?", "quran"],
     ["first sindhi translation of quran by", "aakhund azizullah halai"],
     ["Injeel means", "good news"],
@@ -156,12 +156,65 @@ islamiat_50 = [
     ["Gate keeper of hell is", "malik"],
 ]
 
+abbreviations_2 = [
+    ["ssp", "senior superintendent police"],
+    ["psp", "police services of pakistan"],
+    ["dig", "deputy inspector general"],
+    ["ig", "inspector general"],
+    ["sho", "station house officer"],
+    ["dsp", "deputy superintendent police"],
+    ["asi", "assistant sub inspector"],
+    ["si", "sub inspector"],
+    ["rpo", "regional police officer"],
+    ["dc", "deputy commissioner"],
+    ["ac", "assistant commissioner"],
+    ["asp", "assistant superintendent police"],
+    ["bp", "boiling point"],
+    ["mp", "melting point"],
+    ["mpa", "member of provincial assembly"],
+    ["mna", "member of national assembly"],
+    ["mri", "magnetic resonance imaging"],
+    ["mcqs", "multiple choice questions"],
+    ["bcqs", "best choice questions"],
+    ["stevta", "sindh technical education and vocational training authority"],
+    ["navttc", "national vocational and technical training commission"],
+    ["fifa", "international federation of association football"],
+    ["nab", "national accountability bureau"],
+    ["nicvd", "national institute of cardiovascular diseases"],
+    ["siut", "sindh institute of urology and transplantation"],
+    ["llb", "bachelor of laws"],
+    ["bise", "board of intermediate and secondary education"],
+    ["salu", "shah abdul latif university"],
+    ["eu", "european union"],
+    ["ogdcl", "oil and gas development company limited"],
+    ["seato", "southeast asia treaty organization"],
+    ["cento", "central treaty organization"],
+    ["fm", "frequency modulation"],
+    ["am", "ante meridiem"],
+    ["pm", "post meridiem"],
+    ["wapda", "water and power development authority"],
+    ["unesco", "united nations educational, scientific and cultural organization"],
+    ["unicef", "united nations childrens fund"],
+    ["wto", "world trade organization"],
+    ["who", "world health organization"],
+    ["ict", "information and communication technology"],
+    ["ptcl", "pakistan telecommunication company limited"],
+    ["isi", "inter services intelligence"],
+    ["raw", "research and analysis wing"],
+    ["ispr", "inter services public relations"],
+    ["mbbs", "bachelor of medicine and bachelor of surgery"],
+    ["bds", "bachelor of dental surgery"],
+    ["gre", "graduate record examination"],
+    ["gat", "government acceptance test"],
+    ["nts", "national testing service"],
+]
+
 difficult_words = []
 
 # * OPTIONS
-list_to_use = islamiat_50  # <List name>
-shuffle = False  # True/False
-cursor = 14  # 0 for beginning of the list
+list_to_use = abbreviations_2  # <List name>
+shuffle = True  # True/False
+cursor = 0  # 0 for beginning of the list
 
 
 if shuffle == True:
